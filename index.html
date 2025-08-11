@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Analog Clock Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="clockimage.jpg" >
+</head>
+<body>
+  <header>
+    <h1> MY CLOCK </h1>
+  </header>
+
+  <main>
+    <!-- Clock Section -->
+    <section class="analog-clock">
+      <div class="clock">
+        <!-- Numbers around the clock -->
+        <div class="number" style="--n:1">1</div>
+        <div class="number" style="--n:2">2</div>
+        <div class="number" style="--n:3">3</div>
+        <div class="number" style="--n:4">4</div>
+        <div class="number" style="--n:5">5</div>
+        <div class="number" style="--n:6">6</div>
+        <div class="number" style="--n:7">7</div>
+        <div class="number" style="--n:8">8</div>
+        <div class="number" style="--n:9">9</div>
+        <div class="number" style="--n:10">10</div>
+        <div class="number" style="--n:11">11</div>
+        <div class="number" style="--n:12">12</div>
+
+        <!-- Hands -->
+        <div class="hand hour"></div>
+        <div class="hand minute"></div>
+        <div class="hand second"></div>
+
+        <!-- Center Dot -->
+        <div class="center-dot"></div>
+      </div>
+    </section>
+
+    <!-- Info Panel -->
+    <aside class="date-info">
+      <h3>:--Date Info--:</h3>
+      <div><strong>YEAR</strong>: <span id="year"></span></div>
+      <div><strong>MONTH</strong>: <span id="month"></span></div>
+      <div><strong>DATE</strong>: <span id="date"></span></div>
+      <div><strong>DAY</strong>: <span id="day"></span></div>
+    </aside>
+  </main>
+
+  <!-- Digital Time Display -->
+  <footer>
+    <strong>TIME =</strong>
+    <span>Hours: <span class="box" id="hour-box">00</span></span>
+    <span>Minutes: <span class="box" id="minute-box">00</span></span>
+    <span>Seconds: <span class="box" id="second-box">00</span></span>
+  </footer>
+
+  <script src="script.js"></script>
+  <br><br>
+
+
+</body>
+</html>

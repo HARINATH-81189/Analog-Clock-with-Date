@@ -1,0 +1,200 @@
+html{
+  scroll-behavior: smooth;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+background: #9dbdbd;
+background: #9dbdbd;
+background: linear-gradient(90deg, rgba(157, 189, 189, 1) 0%, rgba(135, 234, 237, 1) 85%, rgba(176, 206, 212, 1) 100%);  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 20px;
+  text-decoration: underline;
+  border: 2px rgb(18, 19, 20);
+  border-radius: 25px;
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  margin-bottom: 40px;
+  padding: 0 100px;
+}
+
+.analog-clock {
+  flex-shrink: 0;
+}
+
+.analog-clock .clock {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border: 5px solid #36a0ce;
+  border-radius: 50%;
+  box-shadow: 10px 10px 10px rgba(187, 230, 139, 0.1);
+}
+
+.number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-weight: bold;
+  transform: rotate(calc(var(--n) * 30deg)) translate(0, -130px) rotate(calc(var(--n) * -30deg));
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translateX(-50%);
+}
+
+/* Hour hand with arrow */
+.hour {
+  width: 3px;
+  height: 85px;
+  background: black;
+  position: absolute;
+}
+
+.hour::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 10px solid black;
+}
+
+/* Minute hand with arrow */
+.minute {
+  width: 2px;
+  height: 95px;
+  background: blue;
+  position: absolute;
+}
+
+.minute::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 10px solid blue;
+}
+
+/* Second hand with arrow */
+.second {
+  width: 2px;
+  height: 105px;
+  background: red;
+  position: absolute;
+}
+
+.second::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 10px solid red;
+}
+
+/* Center pivot dot */
+.center-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: black;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* Right panel */
+.date-info {
+  font-size: 24px;
+  text-align:left;
+  line-height: 2.4; /* Spacing line by line */
+color: rgb(14, 14, 13);
+  height: 250px;
+  width: 300px;
+}
+
+footer {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+footer span {
+  margin: 0 15px;
+}
+
+.box {
+  border: 2px solid #6473e6;
+  padding: 5px 10px;
+  display: inline-block;
+  background: #0e0505;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 2 red;
+    transition: 1.3s ease;
+
+
+}
+.clock{
+background: #7ecc9c;
+background: linear-gradient(90deg, rgba(126, 204, 156, 1) 0%, rgba(186, 209, 146, 1) 48%, rgba(150, 224, 160, 1) 100%);}
+
+
+
+button{
+  height: 30px;
+  width: 200px;
+  border-radius: 30px;
+    transition: 1s ease;
+   background-color: #0e0505;
+  color: rgb(15, 199, 240);
+
+
+}
+button:hover{
+  transition: 1s ease;
+    transform: scale(1.1);
+
+  border: 2px solid green;
+ 
+}
+.box:hover{
+  transition: 1.3s ease;
+  transform: scale(1.1);
+  box-shadow: 10px 10px 10px red;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
